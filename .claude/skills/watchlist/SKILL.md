@@ -10,7 +10,7 @@ allowed-tools: Bash(python3 *)
 $ARGUMENTS を解析し、以下のコマンドを実行してください。
 
 ```bash
-python3 /Users/kikuchihiroyuki/stock-skills/.claude/skills/watchlist/scripts/manage_watchlist.py $ARGUMENTS
+/opt/homebrew/bin/python3.11 /Users/toshifumisato/Desktop/OceanSpringOnline/.secretary/finance-ch/stock_skills/.claude/skills/watchlist/scripts/manage_watchlist.py $ARGUMENTS
 ```
 
 結果をそのまま表示してください。

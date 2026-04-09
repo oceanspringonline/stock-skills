@@ -12,7 +12,7 @@ $ARGUMENTS を解析してリサーチタイプと対象を判定し、以下の
 ## 実行コマンド
 
 ```bash
-python3 /Users/kikuchihiroyuki/stock-skills/.claude/skills/market-research/scripts/run_research.py <command> <target>
+/opt/homebrew/bin/python3.11 /Users/toshifumisato/Desktop/OceanSpringOnline/.secretary/finance-ch/stock_skills/.claude/skills/market-research/scripts/run_research.py <command> <target>
 ```
 
 ## 自然言語ルーティング

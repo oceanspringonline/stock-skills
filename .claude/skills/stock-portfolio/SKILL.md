@@ -12,7 +12,7 @@ $ARGUMENTS を解析してコマンドを判定し、以下のコマンドを実
 ## 実行コマンド
 
 ```bash
-python3 /Users/kikuchihiroyuki/stock-skills/.claude/skills/stock-portfolio/scripts/run_portfolio.py <command> [args]
+/opt/homebrew/bin/python3.11 /Users/toshifumisato/Desktop/OceanSpringOnline/.secretary/finance-ch/stock_skills/.claude/skills/stock-portfolio/scripts/run_portfolio.py <command> [args]
 ```
 
 ## コマンド一覧

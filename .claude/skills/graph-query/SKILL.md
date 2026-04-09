@@ -12,7 +12,7 @@ allowed-tools: Bash(python3 *)
 ## 実行コマンド
 
 ```bash
-python3 .claude/skills/graph-query/scripts/run_query.py "自然言語クエリ"
+/opt/homebrew/bin/python3.11 .claude/skills/graph-query/scripts/run_query.py "自然言語クエリ"
 ```
 
 ## 自然言語ルーティング

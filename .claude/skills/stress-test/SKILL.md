@@ -12,7 +12,7 @@ $ARGUMENTS を解析してポートフォリオ銘柄リストとシナリオを
 ## 実行コマンド
 
 ```bash
-python3 /Users/kikuchihiroyuki/stock-skills/.claude/skills/stress-test/scripts/run_stress_test.py --portfolio <symbols> [--scenario <scenario>] [--weights <weights>]
+/opt/homebrew/bin/python3.11 /Users/toshifumisato/Desktop/OceanSpringOnline/.secretary/finance-ch/stock_skills/.claude/skills/stress-test/scripts/run_stress_test.py --portfolio <symbols> [--scenario <scenario>] [--weights <weights>]
 ```
 
 ## 自然言語ルーティング

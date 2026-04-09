@@ -12,7 +12,7 @@ $ARGUMENTS を解析し、以下のコマンドを実行してください。
 ## 実行コマンド
 
 ```bash
-python3 /Users/kikuchihiroyuki/stock-skills/.claude/skills/investment-note/scripts/manage_note.py $ARGUMENTS
+/opt/homebrew/bin/python3.11 /Users/toshifumisato/Desktop/OceanSpringOnline/.secretary/finance-ch/stock_skills/.claude/skills/investment-note/scripts/manage_note.py $ARGUMENTS
 ```
 
 結果をそのまま表示してください。
